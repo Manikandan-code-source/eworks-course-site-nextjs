@@ -8,11 +8,11 @@ interface CourseCardProps {
 
 export default function CourseCard({ course }: CourseCardProps) {
   return (
-    <Link href={`/courses/${course.id}`} className="group block h-full overflow-hidden rounded-3xl bg-white/60 backdrop-blur-md border border-slate-200 transition-all hover:bg-white/90 hover:border-blue-300 hover:-translate-y-2 duration-500 shadow-xl hover:shadow-[0_20px_40px_-15px_rgba(59,130,246,0.2)] relative">
+    <Link href={`/courses/${course.id}`} className="group flex flex-col h-full overflow-hidden rounded-3xl bg-white/60 backdrop-blur-md border border-slate-200 transition-all hover:bg-white/90 hover:border-blue-300 hover:-translate-y-2 duration-500 shadow-xl hover:shadow-[0_20px_40px_-15px_rgba(59,130,246,0.2)] relative">
       {/* Glow effect on hover */}
       <div className="absolute inset-0 bg-gradient-to-tr from-blue-500/0 via-purple-500/0 to-blue-500/0 opacity-0 group-hover:opacity-20 transition-opacity duration-500"></div>
       
-      <div className="relative aspect-video w-full overflow-hidden bg-slate-100">
+      <div className="relative aspect-video w-full flex-shrink-0 overflow-hidden bg-slate-100">
         <Image
           src={course.thumbnail}
           alt={course.title}
@@ -26,7 +26,7 @@ export default function CourseCard({ course }: CourseCardProps) {
         </div>
       </div>
       
-      <div className="p-6 flex flex-col h-[calc(100%-10rem)] relative z-10">
+      <div className="p-6 flex flex-col flex-grow relative z-10">
         <h3 className="text-xl font-bold text-slate-900 line-clamp-2 mb-3 group-hover:text-blue-600 transition-colors duration-300 drop-shadow-sm">
           {course.title}
         </h3>
