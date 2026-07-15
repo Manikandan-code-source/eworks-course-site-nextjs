@@ -1,0 +1,134 @@
+[
+  {
+    "id": "1",
+    "title": "React Fundamentals",
+    "category": "Frontend",
+    "price": 1999,
+    "rating": 4.6,
+    "thumbnail": "https://picsum.photos/seed/react/400/250",
+    "mentor": "Anita Rao",
+    "description": "Learn components, props, state, and hooks by building real UI.",
+    "syllabus": ["JSX & components", "State & props", "Hooks", "Lists & forms"]
+  },
+  {
+    "id": "2",
+    "title": "Next.js in Depth",
+    "category": "Frontend",
+    "price": 2499,
+    "rating": 4.8,
+    "thumbnail": "https://picsum.photos/seed/next/400/250",
+    "mentor": "Vikram Shah",
+    "description": "Server rendering, routing, and data fetching with the App Router.",
+    "syllabus": ["App Router", "Server components", "Data fetching", "SEO & metadata"]
+  },
+  {
+    "id": "3",
+    "title": "Node & Express APIs",
+    "category": "Backend",
+    "price": 2299,
+    "rating": 4.5,
+    "thumbnail": "https://picsum.photos/seed/node/400/250",
+    "mentor": "Priya Menon",
+    "description": "Build REST APIs with Express, middleware, and PostgreSQL.",
+    "syllabus": ["Routing", "Middleware", "Auth", "Postgres"]
+  },
+  {
+    "id": "4",
+    "title": "PostgreSQL for Developers",
+    "category": "Backend",
+    "price": 2099,
+    "rating": 4.4,
+    "thumbnail": "https://picsum.photos/seed/postgres/400/250",
+    "mentor": "Rahul Nair",
+    "description": "Relational modelling, joins, indexing, and query performance.",
+    "syllabus": ["Schema design", "Joins", "Indexes", "Transactions"]
+  },
+  {
+    "id": "5",
+    "title": "TypeScript Essentials",
+    "category": "Frontend",
+    "price": 1799,
+    "rating": 4.7,
+    "thumbnail": "https://picsum.photos/seed/typescript/400/250",
+    "mentor": "Sara Thomas",
+    "description": "Add safe, expressive types to your JavaScript projects.",
+    "syllabus": ["Types & interfaces", "Generics", "Narrowing", "Utility types"]
+  },
+  {
+    "id": "6",
+    "title": "UI/UX Design Basics",
+    "category": "Design",
+    "price": 1599,
+    "rating": 4.3,
+    "thumbnail": "https://picsum.photos/seed/design/400/250",
+    "mentor": "Neha Gupta",
+    "description": "Principles of layout, colour, and usable interface design.",
+    "syllabus": ["Layout", "Colour & type", "Wireframing", "Usability"]
+  },
+  {
+    "id": "7",
+    "title": "REST & GraphQL APIs",
+    "category": "Backend",
+    "price": 2399,
+    "rating": 4.5,
+    "thumbnail": "https://picsum.photos/seed/graphql/400/250",
+    "mentor": "Arjun Das",
+    "description": "Design and consume REST and GraphQL APIs the right way.",
+    "syllabus": ["REST design", "GraphQL schema", "Resolvers", "Versioning"]
+  },
+  {
+    "id": "8",
+    "title": "Data Structures in JavaScript",
+    "category": "Data",
+    "price": 2199,
+    "rating": 4.6,
+    "thumbnail": "https://picsum.photos/seed/dsa/400/250",
+    "mentor": "Karthik Iyer",
+    "description": "Arrays, maps, trees, and the trade-offs behind them.",
+    "syllabus": ["Arrays & maps", "Recursion", "Trees", "Complexity"]
+  },
+  {
+    "id": "9",
+    "title": "Tailwind CSS Mastery",
+    "category": "Frontend",
+    "price": 1499,
+    "rating": 4.4,
+    "thumbnail": "https://picsum.photos/seed/tailwind/400/250",
+    "mentor": "Meera Pillai",
+    "description": "Build responsive interfaces fast with utility-first CSS.",
+    "syllabus": ["Utility classes", "Responsive design", "Theming", "Components"]
+  },
+  {
+    "id": "10",
+    "title": "AWS for Web Developers",
+    "category": "DevOps",
+    "price": 2699,
+    "rating": 4.5,
+    "thumbnail": "https://picsum.photos/seed/aws/400/250",
+    "mentor": "Sanjay Kumar",
+    "description": "Deploy and scale web apps on EC2, S3, and CloudFront.",
+    "syllabus": ["EC2 & S3", "CloudFront", "Deployment", "Scaling"]
+  },
+  {
+    "id": "11",
+    "title": "Testing React Apps",
+    "category": "Frontend",
+    "price": 1899,
+    "rating": 4.3,
+    "thumbnail": "https://picsum.photos/seed/testing/400/250",
+    "mentor": "Divya Krishnan",
+    "description": "Unit and integration testing with Jest and React Testing Library.",
+    "syllabus": ["Jest basics", "RTL queries", "Mocking", "Integration tests"]
+  },
+  {
+    "id": "12",
+    "title": "Intro to Data Analytics",
+    "category": "Data",
+    "price": 2049,
+    "rating": 4.2,
+    "thumbnail": "https://picsum.photos/seed/analytics/400/250",
+    "mentor": "Farhan Ali",
+    "description": "Turn raw data into insights with practical analytics workflows.",
+    "syllabus": ["Data cleaning", "Aggregation", "Visualisation", "Reporting"]
+  }
+]
