@@ -34,14 +34,14 @@ export default async function CoursesPage({
   const courses = await getCourses(query);
 
   return (
-    <div className="min-h-screen py-20 px-4 sm:px-6 lg:px-8 animate-page-transition">
+    <div className="min-h-screen py-12 md:py-20 px-4 sm:px-6 lg:px-8 animate-page-transition">
       <div className="max-w-7xl mx-auto">
-        <div className="text-center mb-16 relative">
+        <div className="text-center mb-10 md:mb-16 relative">
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-blue-500/20 rounded-full blur-[100px] -z-10"></div>
-          <h1 className="text-5xl md:text-7xl font-black text-white tracking-tighter mb-6 drop-shadow-sm">
-            Master the <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-indigo-400 to-purple-500">Future</span>
+          <h1 className="text-4xl md:text-5xl lg:text-7xl font-black text-slate-900 tracking-tighter mb-4 md:mb-6 drop-shadow-sm">
+            Master the <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600">Future</span>
           </h1>
-          <p className="text-xl text-gray-400 max-w-2xl mx-auto font-medium">
+          <p className="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto font-medium px-4 md:px-0">
             Elevate your career with our expertly crafted programming and design courses.
           </p>
         </div>
@@ -55,14 +55,14 @@ export default async function CoursesPage({
             ))}
           </div>
         ) : (
-          <div className="text-center py-24 bg-white/5 backdrop-blur-md rounded-3xl border border-white/10 shadow-2xl relative overflow-hidden">
-            <div className="absolute inset-0 bg-gradient-to-b from-white/5 to-transparent"></div>
+          <div className="text-center py-24 bg-white/60 backdrop-blur-md rounded-3xl border border-slate-200 shadow-xl relative overflow-hidden">
+            <div className="absolute inset-0 bg-gradient-to-b from-white/60 to-transparent"></div>
             <div className="relative z-10">
-              <svg className="mx-auto h-20 w-20 text-gray-500 mb-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <svg className="mx-auto h-20 w-20 text-slate-400 mb-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1} d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
               </svg>
-              <h3 className="text-2xl font-bold text-white mb-3">No courses found</h3>
-              <p className="text-gray-400 text-lg">We couldn't find any courses matching "{query}".</p>
+              <h3 className="text-2xl font-bold text-slate-900 mb-3">No courses found</h3>
+              <p className="text-slate-600 text-lg">We couldn't find any courses matching "{query}".</p>
             </div>
           </div>
         )}

@@ -32,8 +32,8 @@ export default function SearchBox() {
   return (
     <form onSubmit={handleSearch} className="relative max-w-2xl w-full mx-auto mb-16">
       <div className="relative flex items-center group">
-        <div className="absolute inset-y-0 left-0 pl-6 flex items-center pointer-events-none text-gray-500 group-focus-within:text-blue-400 transition-colors">
-          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2.5} stroke="currentColor" className="w-6 h-6">
+        <div className="absolute inset-y-0 left-0 pl-4 md:pl-6 flex items-center pointer-events-none text-slate-400 group-focus-within:text-blue-600 transition-colors">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2.5} stroke="currentColor" className="w-5 h-5 md:w-6 md:h-6">
             <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
           </svg>
         </div>
@@ -43,7 +43,7 @@ export default function SearchBox() {
           name="q"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          className="block w-full pl-16 pr-32 py-5 bg-white/5 backdrop-blur-xl border border-white/10 rounded-full text-white placeholder-gray-500 shadow-2xl focus:outline-none focus:ring-2 focus:ring-blue-500/50 focus:border-blue-500/50 focus:bg-white/10 transition-all text-lg font-medium"
+          className="block w-full pl-12 pr-28 py-4 md:pl-16 md:pr-32 md:py-5 bg-white/80 backdrop-blur-xl border border-slate-200 rounded-full text-slate-900 placeholder-slate-400 shadow-xl focus:outline-none focus:ring-2 focus:ring-blue-500/50 focus:border-blue-500/50 focus:bg-white transition-all text-base md:text-lg font-medium"
           placeholder="Search for your next skill..."
         />
         
@@ -51,7 +51,7 @@ export default function SearchBox() {
           <button
             type="submit"
             disabled={isPending}
-            className="px-8 py-3.5 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white text-base font-bold rounded-full shadow-[0_0_20px_rgba(59,130,246,0.4)] transition-all active:scale-95 disabled:opacity-70 disabled:pointer-events-none hover:shadow-[0_0_30px_rgba(59,130,246,0.6)]"
+            className="px-5 py-2.5 md:px-8 md:py-3.5 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white text-sm md:text-base font-bold rounded-full shadow-[0_0_20px_rgba(59,130,246,0.4)] transition-all active:scale-95 disabled:opacity-70 disabled:pointer-events-none hover:shadow-[0_0_30px_rgba(59,130,246,0.6)]"
           >
             {isPending ? (
               <svg className="animate-spin h-6 w-6 text-white mx-auto" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
